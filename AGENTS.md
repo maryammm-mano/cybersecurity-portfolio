@@ -54,3 +54,8 @@ belong to this project, so change one only when the user asks for a different
 standard. Only Oxlint loads `tools/oxlint/`, `@cloudflare/oxlint-config`,
 `@oxlint/plugins` and `oxlint-tsgolint`, so keep them even when a tool reports
 them unused.
+
+## Portfolio structure
+
+- All portfolio text (profile, education, skills, projects, achievement, nav) lives in `src/content/portfolio.ts`; components only render it. Why: content changes stay in one file.
+- Section components live in `src/components/portfolio/`, and `src/routes/index.tsx` composes them as one page with hash-linked sections. Why: sections are scroll targets, not separate pages.
