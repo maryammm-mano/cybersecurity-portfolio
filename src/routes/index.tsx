@@ -53,7 +53,7 @@ function About(): ReactElement {
         <dl className="divide-y divide-border rounded-xl border border-border bg-card px-6 shadow-card">
           {glance.map((item) => (
             <div key={item.label} className="py-4">
-              <dt className="font-mono text-xs tracking-widest text-muted-foreground uppercase">
+              <dt className="font-mono text-[0.8125rem] tracking-widest sm:text-xs text-muted-foreground uppercase">
                 {item.label}
               </dt>
               <dd className="mt-1 font-medium text-foreground">{item.value}</dd>
@@ -153,7 +153,7 @@ function Achievements(): ReactElement {
         <div className="min-w-0">
           <h3 className="text-xl font-semibold text-foreground">{achievement.title}</h3>
           <p className="mt-1 text-muted-foreground">{achievement.place}</p>
-          <p className="mt-3 inline-flex rounded-md bg-secondary px-2.5 py-1 font-mono text-xs font-medium text-secondary-foreground">
+          <p className="mt-3 inline-flex rounded-md bg-secondary px-2.5 py-1 font-mono text-[0.8125rem] font-medium text-secondary-foreground sm:text-xs">
             {achievement.award}
           </p>
           <p className="mt-4 leading-relaxed text-muted-foreground">{achievement.description}</p>
@@ -168,10 +168,10 @@ function Contact(): ReactElement {
     <section
       id="contact"
       aria-labelledby="contact-title"
-      className="scroll-mt-16 bg-hero py-20 text-hero-foreground sm:py-24 lg:py-28"
+      className="scroll-mt-16 bg-hero py-16 text-hero-foreground sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-3xl px-5 text-center sm:px-8">
-        <p className="font-mono text-xs font-medium tracking-widest text-accent uppercase">
+        <p className="font-mono text-[0.8125rem] font-medium tracking-widest text-accent uppercase sm:text-xs">
           <span aria-hidden>06 / </span>
           Contact
         </p>
@@ -215,7 +215,7 @@ function Index(): ReactElement {
         <Achievements />
         <Contact />
       </main>
-      <footer className="border-t border-hero-border bg-hero py-6 text-center text-sm text-hero-muted">
+      <footer className="border-t border-hero-border bg-hero px-5 py-6 text-center text-sm text-hero-muted">
         {profile.name} · {profile.role}, {profile.university}
       </footer>
     </div>

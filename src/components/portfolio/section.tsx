@@ -23,10 +23,10 @@ export function Section({
     <section
       id={id}
       aria-labelledby={`${id}-title`}
-      className={cn("scroll-mt-16 py-20 sm:py-24 lg:py-28", tinted ? "bg-muted" : "bg-background")}
+      className={cn("scroll-mt-16 py-16 sm:py-24 lg:py-28", tinted ? "bg-muted" : "bg-background")}
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
-        <p className="font-mono text-xs font-medium tracking-widest text-accent-ink uppercase">
+        <p className="font-mono text-[0.8125rem] font-medium tracking-widest sm:text-xs text-accent-ink uppercase">
           <span aria-hidden>{index} / </span>
           {eyebrow}
         </p>

@@ -30,7 +30,7 @@ export function ProjectCard({ project, position }: ProjectCardProps): ReactEleme
         {project.tags.map((tag) => (
           <li
             key={tag}
-            className="rounded-md bg-secondary px-2.5 py-1 font-mono text-xs font-medium text-secondary-foreground"
+            className="rounded-md bg-secondary px-2.5 py-1 font-mono text-[0.8125rem] font-medium sm:text-xs text-secondary-foreground"
           >
             {tag}
           </li>

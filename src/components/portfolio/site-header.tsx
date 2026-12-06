@@ -71,7 +71,7 @@ export function SiteHeader(): ReactElement {
 
         <button
           type="button"
-          className="inline-flex size-10 items-center justify-center rounded-md border border-hero-border text-hero-foreground focus-visible:outline-2 focus-visible:outline-accent lg:hidden"
+          className="inline-flex size-11 items-center justify-center rounded-md border border-hero-border text-hero-foreground focus-visible:outline-2 focus-visible:outline-accent lg:hidden"
           aria-expanded={menuOpen}
           aria-controls="mobile-menu"
           aria-label={menuOpen ? "Close menu" : "Open menu"}
@@ -91,7 +91,7 @@ export function SiteHeader(): ReactElement {
         <nav
           id="mobile-menu"
           aria-label="Sections"
-          className="border-t border-hero-border bg-hero lg:hidden"
+          className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-hero-border bg-hero lg:hidden"
         >
           <ul className="mx-auto grid max-w-6xl gap-1 px-5 py-3 sm:grid-cols-2 sm:px-8">
             {navItems.map((item) => (
