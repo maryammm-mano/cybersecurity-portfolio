@@ -80,32 +80,32 @@
 }
 
 @theme {
-  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 }
 
 :root {
   --radius: 0.75rem;
-  --background: oklch(0.985 0.004 250);
-  --foreground: oklch(0.21 0.05 262);
+  --background: oklch(0.985 0.006 235);
+  --foreground: oklch(0.2 0.06 262);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.21 0.05 262);
+  --card-foreground: oklch(0.2 0.06 262);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.21 0.05 262);
-  --primary: oklch(0.36 0.11 262);
+  --popover-foreground: oklch(0.2 0.06 262);
+  --primary: oklch(0.3 0.1 262);
   --primary-foreground: oklch(0.985 0.004 250);
-  --secondary: oklch(0.95 0.015 255);
-  --secondary-foreground: oklch(0.3 0.08 262);
-  --muted: oklch(0.962 0.01 255);
-  --muted-foreground: oklch(0.45 0.035 260);
-  --accent: oklch(0.8 0.13 78);
-  --accent-foreground: oklch(0.24 0.05 262);
+  --secondary: oklch(0.92 0.045 235);
+  --secondary-foreground: oklch(0.28 0.09 258);
+  --muted: oklch(0.955 0.025 235);
+  --muted-foreground: oklch(0.44 0.04 255);
+  --accent: oklch(0.8 0.14 75);
+  --accent-foreground: oklch(0.22 0.06 262);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.905 0.018 255);
-  --input: oklch(0.905 0.018 255);
-  --ring: oklch(0.55 0.13 262);
+  --border: oklch(0.89 0.035 238);
+  --input: oklch(0.89 0.035 238);
+  --ring: oklch(0.68 0.11 238);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -119,11 +119,11 @@
   --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
   --sidebar-border: oklch(0.929 0.013 255.508);
   --sidebar-ring: oklch(0.704 0.04 256.788);
-  --hero: oklch(0.2 0.055 262);
-  --hero-raised: oklch(0.255 0.065 262);
-  --hero-foreground: oklch(0.975 0.008 250);
-  --hero-muted: oklch(0.8 0.035 255);
-  --hero-border: oklch(1 0 0 / 12%);
+  --hero: oklch(0.19 0.065 262);
+  --hero-raised: oklch(0.245 0.075 262);
+  --hero-foreground: oklch(0.98 0.008 235);
+  --hero-muted: oklch(0.84 0.06 235);
+  --hero-border: oklch(0.84 0.06 235 / 16%);
   --accent-ink: oklch(0.5 0.11 65);
   --shadow-card: 0 1px 2px oklch(0.21 0.05 262 / 6%), 0 12px 32px -16px oklch(0.21 0.05 262 / 22%);
 }
