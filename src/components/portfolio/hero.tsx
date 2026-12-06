@@ -57,9 +57,9 @@ export function Hero(): ReactElement {
       className="relative scroll-mt-16 overflow-hidden bg-hero text-hero-foreground"
     >
       <div aria-hidden className="hero-grid absolute inset-0" />
-      <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 sm:px-8 sm:py-28 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:py-32">
+      <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 sm:px-8 sm:py-24 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:py-28">
         <div className="min-w-0">
-          <p className="inline-flex items-center gap-2 rounded-full border border-hero-border px-3 py-1 font-mono text-xs text-hero-muted">
+          <p className="inline-flex items-center gap-2 rounded-full border border-hero-border px-3 py-1 font-mono text-sm text-hero-muted">
             <span aria-hidden className="size-1.5 rounded-full bg-accent" />
             {profile.role} · {profile.currentSemester}
           </p>
@@ -69,8 +69,10 @@ export function Hero(): ReactElement {
           >
             {profile.name}
           </h1>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-hero-muted">{profile.intro}</p>
-          <div className="mt-9 flex flex-wrap gap-3">
+          <p className="mt-6 max-w-xl text-xl leading-relaxed text-hero-foreground/90 sm:text-[1.375rem]">
+            {profile.intro}
+          </p>
+          <div className="mt-10 flex flex-wrap gap-3">
             <Link
               to="/"
               hash="projects"

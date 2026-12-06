@@ -17,8 +17,16 @@ export function ProjectCard({ project, position }: ProjectCardProps): ReactEleme
       <p aria-hidden className="font-mono text-sm text-muted-foreground">
         {String(position).padStart(2, "0")}
       </p>
-      <h3 className="mt-3 text-xl leading-snug font-semibold text-foreground">{project.title}</h3>
-      <ul aria-label="Technologies" className="mt-4 flex flex-wrap gap-2">
+      <h3 className="mt-3 text-xl leading-snug font-semibold text-foreground md:min-h-[3.5rem]">
+        {project.title}
+      </h3>
+      <p className="mt-3 pb-6 text-[0.95rem] leading-relaxed text-muted-foreground">
+        {project.description}
+      </p>
+      <ul
+        aria-label="Technologies"
+        className="mt-auto flex flex-wrap gap-2 border-t border-border pt-4"
+      >
         {project.tags.map((tag) => (
           <li
             key={tag}
@@ -28,9 +36,6 @@ export function ProjectCard({ project, position }: ProjectCardProps): ReactEleme
           </li>
         ))}
       </ul>
-      <p className="mt-4 text-[0.95rem] leading-relaxed text-muted-foreground">
-        {project.description}
-      </p>
     </article>
   );
 }

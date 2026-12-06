@@ -106,7 +106,7 @@ function Skills(): ReactElement {
             key={group.category}
             className="rounded-xl border border-border bg-card p-6 shadow-card"
           >
-            <h3 className="text-lg font-semibold text-foreground">{group.category}</h3>
+            <h3 className="text-xl font-semibold text-foreground">{group.category}</h3>
             <ul className="mt-4 flex flex-wrap gap-2">
               {group.skills.map((skill) => (
                 <li
@@ -168,17 +168,18 @@ function Contact(): ReactElement {
     <section
       id="contact"
       aria-labelledby="contact-title"
-      className="scroll-mt-16 bg-hero py-20 text-hero-foreground sm:py-28"
+      className="scroll-mt-16 bg-hero py-20 text-hero-foreground sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-3xl px-5 text-center sm:px-8">
         <p className="font-mono text-xs font-medium tracking-widest text-accent uppercase">
           <span aria-hidden>06 / </span>
           Contact
         </p>
-        <h2 id="contact-title" className="mt-3 text-3xl font-semibold tracking-tight sm:text-5xl">
+        <h2 id="contact-title" className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">
           Let&apos;s connect
         </h2>
-        <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-hero-muted">
+        <span aria-hidden className="mx-auto mt-5 block h-1 w-12 rounded-full bg-accent" />
+        <p className="mx-auto mt-8 max-w-xl text-lg leading-relaxed text-hero-muted">
           {profile.contactMessage}
         </p>
         <a

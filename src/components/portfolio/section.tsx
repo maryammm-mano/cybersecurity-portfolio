@@ -23,7 +23,7 @@ export function Section({
     <section
       id={id}
       aria-labelledby={`${id}-title`}
-      className={cn("scroll-mt-16 py-16 sm:py-24", tinted ? "bg-muted" : "bg-background")}
+      className={cn("scroll-mt-16 py-20 sm:py-24 lg:py-28", tinted ? "bg-muted" : "bg-background")}
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <p className="font-mono text-xs font-medium tracking-widest text-accent-ink uppercase">
@@ -36,7 +36,8 @@ export function Section({
         >
           {title}
         </h2>
-        <div className="mt-10">{children}</div>
+        <span aria-hidden className="mt-5 block h-1 w-12 rounded-full bg-accent" />
+        <div className="mt-10 sm:mt-12">{children}</div>
       </div>
     </section>
   );
