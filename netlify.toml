@@ -1,0 +1,10 @@
+# TanStack Start + Nitro build for Netlify.
+# Nitro's `netlify` preset writes static assets to `dist/` and the SSR handler to
+# `.netlify/functions-internal/server`, which Netlify deploys automatically.
+[build]
+  command = "bun run build"
+  publish = "dist"
+
+[build.environment]
+  # Pin the Nitro preset so the build never falls back to the Cloudflare target.
+  NITRO_PRESET = "netlify"
