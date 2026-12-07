@@ -54,3 +54,4 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+Updated in Part 6 of the ICT Lab project
